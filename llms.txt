@@ -1,0 +1,19 @@
+# semantic-saas-account-dedupe
+
+> A typed Python example for reviewing semantically similar SaaS account records.
+
+## What this repository proves
+
+User outcome: Shows how semantic similarity and lifecycle policy can produce an auditable account review decision.
+Use case: semantic account review
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.collection.create, vector.upsert, vector.query
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_semantic_dedupe.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
